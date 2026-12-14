@@ -1,4 +1,4 @@
-package BoletinSemáforos.ejercicio2.modelo;
+package Tema2.BoletinSemáforos.ejercicio2.modelo;
 
 import java.util.concurrent.Semaphore;
 

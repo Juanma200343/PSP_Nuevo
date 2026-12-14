@@ -1,4 +1,4 @@
-package BoletinSemáforos.ejercicio1.modelo;
+package Tema2.BoletinSemáforos.ejercicio1.modelo;
 
 
 public class Cuenta{

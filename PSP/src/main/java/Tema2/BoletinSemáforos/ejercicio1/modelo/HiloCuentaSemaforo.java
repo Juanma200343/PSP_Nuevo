@@ -1,4 +1,4 @@
-package BoletinSemáforos.ejercicio1.modelo;
+package Tema2.BoletinSemáforos.ejercicio1.modelo;
 
 import java.util.concurrent.Semaphore;
 
@@ -19,7 +19,7 @@ public class HiloCuentaSemaforo extends Thread {
 	public void run() {
 		// TODO Auto-generated method stub
 		try {
-			semaforo.acquire();;
+			semaforo.acquire();
 		} catch (InterruptedException e) {
 			// TODO Auto-generated catch block
 			e.printStackTrace();
@@ -30,7 +30,7 @@ public class HiloCuentaSemaforo extends Thread {
 			cuenta.consultaDatos(nombreCajero);
 		
 		} finally {
-	        semaforo.release();;
+	        semaforo.release();
 		}
 		
 	}

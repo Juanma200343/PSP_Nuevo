@@ -1,8 +1,9 @@
-package BoletinSemáforos.ejercicio2.controller;
+package Tema2.BoletinSemáforos.ejercicio2.controller;
 
 import java.util.concurrent.Semaphore;
 
-import BoletinSemáforos.ejercicio2.modelo.Coche;
+
+import Tema2.BoletinSemáforos.ejercicio2.modelo.Coche;
 
 public class GestionaGasolinera {
 

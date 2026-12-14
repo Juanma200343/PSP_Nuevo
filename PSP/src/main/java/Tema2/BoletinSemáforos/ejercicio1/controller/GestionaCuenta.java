@@ -1,11 +1,12 @@
-package BoletinSemáforos.ejercicio1.controller;
+package Tema2.BoletinSemáforos.ejercicio1.controller;
 
 import java.util.concurrent.Semaphore;
 
-import BoletinSemáforos.ejercicio1.modelo.Cuenta;
-import BoletinSemáforos.ejercicio1.modelo.HiloCuenta;
-import BoletinSemáforos.ejercicio1.modelo.HiloCuentaSemaforo;
-import BoletinSemáforos.ejercicio1.modelo.SemaforoBinario;
+
+import Tema2.BoletinSemáforos.ejercicio1.modelo.Cuenta;
+import Tema2.BoletinSemáforos.ejercicio1.modelo.HiloCuenta;
+import Tema2.BoletinSemáforos.ejercicio1.modelo.HiloCuentaSemaforo;
+import Tema2.BoletinSemáforos.ejercicio1.modelo.SemaforoBinario;
 
 public class GestionaCuenta {
 
